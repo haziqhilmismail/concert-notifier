@@ -10,7 +10,7 @@ The concert notifier sends a Telegram message when an artist that you follow ann
 2. It searches Google News (English, Malay, Indonesian and Japanese editions) for each artist.
 3. It sends the new headlines to Claude Code (`claude -p`, Sonnet). Claude Code keeps only the headlines about shows and writes a one-sentence summary of each.
 4. It sends each summary to Telegram.
-5. It writes the 30 newest alerts to `~/homer/data/concerts.yml`. The `concerts.html` tile on the Homarr board reads this file.
+5. It writes the 30 newest alerts to `/srv/homer/data/concerts.yml`. The `concerts.html` tile on the Homarr board reads this file.
 
 For a foreign artist, it alerts on shows in Malaysia or Singapore, and on new tours that include Southeast Asia. For an artist with `| local`, it alerts on all concerts and tours.
 
